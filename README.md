@@ -1,8 +1,10 @@
 # Lantern Steady Equities
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/noble-badger-68-6937/lantern-steady-equities/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/noble-badger-68-6937/lantern-steady-equities/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D22.18-brightgreen.svg)](node/package.json)
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--stocks--week--01-orange.svg)](https://make.fun/bounty/predicted-stocks-week-01)
 
 A steady five-session US equities paper-trading bot for the make.fun
 **predicted-stocks-week-01** Witnessed Ghost League on
