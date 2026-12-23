@@ -1,0 +1,1 @@
+{"description":"Steady five-session US equities bot on predicted.gg (paper trading, MPPM gamma=10).","engines":{"node":">=22.18"},"name":"lantern-steady-equities","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","selftest":"node bot.mjs --selftest"},"type":"module","version":"1.0.0"}
